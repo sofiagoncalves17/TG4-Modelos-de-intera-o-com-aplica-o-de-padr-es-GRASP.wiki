@@ -1,4 +1,6 @@
-# Descreva como os padrões foram aplicados e o motivo de sua utilização.
+
+![](https://cdn.discordapp.com/attachments/1078456162514636810/1104164199640350820/SequenceDiagram2_grasp.jpg)
+#  Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
 Criador:
 * controlePedido cria Registradora
